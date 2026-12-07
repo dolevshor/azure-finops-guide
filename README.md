@@ -883,10 +883,21 @@ Additional topics that related to Virtual Machines:
 | :-----------------------                                           | :-----------------------                | :----------------------- | :----------------------- |
 | [Cost optimization for the data lakehouse][Databricks-1]           | Microsoft                               | May 2023                 | Microsoft Learn \| Docs  |
 | [Best practices for cost optimization][Databricks-2]               | Microsoft                               | Jun 2023                 | Microsoft Learn \| Docs  |
+| [Monitor costs using system tables][Databricks-3]                  | Microsoft                               | Sep 2026                 | Microsoft Learn \| Docs  |
+| [Billable usage system table reference][Databricks-4]              | Microsoft                               | Nov 2026                 | Microsoft Learn \| Docs  |
+| [End of life for Standard tier workspaces][Databricks-5]           | Microsoft                               | Nov 2026                 | Microsoft Learn \| Docs  |
+| [finopsradar-lite: open-source SQL checks for Databricks cost leaks][Databricks-6] | [Hi Group][Hi-Group-1]                  | Dec 2026                 | GitHub                   |
+| [Azure Databricks list prices in EUR, all regions (open data)][Databricks-7] | [Hi Group][Hi-Group-1]                  | Dec 2026                 | GitHub                   |
 
 [//]: <> (Azure Databricks links)
 [Databricks-1]: https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/cost-optimization
 [Databricks-2]: https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/cost-optimization/best-practices
+[Databricks-3]: https://learn.microsoft.com/en-us/azure/databricks/admin/usage/system-tables
+[Databricks-4]: https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/billing
+[Databricks-5]: https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/standard-tier
+[Databricks-6]: https://github.com/HiGrp/finopsradar-lite
+[Databricks-7]: https://github.com/HiGrp/finopsradar-lite/tree/main/data
+[Hi-Group-1]: https://github.com/HiGrp
 
 ### Azure AI Services
 
