@@ -934,6 +934,7 @@ For more details read [here](https://focus.finops.org/).
 | [Democratizing FinOps: Transform your practice with FOCUS and Microsoft Fabric][FOCUS-4] | [Michael Flanakin][Michael-Flanakin-2]  | Nov 2023                 | Microsoft Azure Blogs    |
 | [FOCUS: An open specification for cloud cost transparency][FOCUS-5] | [Michael Flanakin][Michael-Flanakin-1] | Jul 2024                 | Microsoft Tech Community |
 | [Moving from FOCUS 1.0 preview to FOCUS 1.0][FOCUS-6]              | [Michael Flanakin][Michael-Flanakin-1]  | Jul 2024                 | Microsoft Tech Community |
+| [Compare one Azure resource's usage charges before and after a change with local FOCUS CSV files][FOCUS-7] | FinOps Beacon | Dec 2026 | GitHub |
 
 [//]: <> (Storage links)
 [FOCUS-1]: https://focus.finops.org/get-started/microsoft
@@ -942,5 +943,6 @@ For more details read [here](https://focus.finops.org/).
 [FOCUS-4]: https://azure.microsoft.com/en-us/blog/democratizing-finops-transform-your-practice-with-focus-and-microsoft-fabric
 [FOCUS-5]: https://techcommunity.microsoft.com/t5/finops-blog/focus-an-open-specification-for-cloud-cost-transparency/ba-p/4184578
 [FOCUS-6]: https://techcommunity.microsoft.com/t5/finops-blog/moving-from-focus-1-0-preview-to-focus-1-0/ba-p/4184346
+[FOCUS-7]: https://github.com/bgwinanature/azure-bill-check
 
 
