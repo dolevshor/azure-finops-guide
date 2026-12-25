@@ -275,12 +275,14 @@ Whether you are new to FinOps or are an experienced professional, this summary i
 | [Master the Azure Pricing Calculator][Calculator-1]                | [John Savill][John-Savill-1]            | Jun 2021                 | YouTube                  |
 | [Functionality and Usage of Pricing and TCO Calculators][Calculator-2] | [John Savill][John-Savill-1]        | Jan 2022                 | YouTube                  |
 | [Microsoft Fabric SKU Estimator][Calculator-3]                     | Microsoft                               |                          | Microsoft Fabric         |
+| [Azure SQL Database Pricing Calculator][Calculator-4]              | Linga                                   | Dec 2026                 | Blog                     |
 
 
 [//]: <> (Calculators links)
 [Calculator-1]: https://www.youtube.com/watch?v=rMKmbZ1SYQg
 [Calculator-2]: https://www.youtube.com/watch?v=pE-bf8i5blU
 [Calculator-3]: https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator
+[Calculator-4]: https://sqlcloudlab.blogspot.com/p/azure-sql-database-pricing-calculator.html
 
 ### Cost Management
 
